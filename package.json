@@ -1,0 +1,10 @@
+{
+  "name": "zhijin-core",
+  "version": "0.1.0",
+  "description": "Offline Chinese quantitative practice, independent answer checks and learning record summaries",
+  "type": "module",
+  "license": "MIT",
+  "exports": "./index.js",
+  "engines": { "node": ">=22" },
+  "scripts": { "test": "node --test" }
+}
